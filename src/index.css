@@ -144,12 +144,16 @@ button:hover, .button:hover { filter: brightness(1.1); }
   border: 3px solid #fff;
   border-radius: 50%;
   background: #ddd;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
   object-fit: cover;
 }
 .point-photos { display: flex; gap: 4px; margin-top: 8px; overflow-x: auto; }
 .point-photos img { display: block; height: 120px; border-radius: 6px; }
 .point-details button { margin-top: 8px; }
+.point-details p { margin: 6px 0; }
+.point-details ul { margin: 0; padding-left: 18px; }
+
+/* Uncertainty circles around points reported more than once */
+.uncertainty-circle { stroke: #e8710a; stroke-width: 2; fill: #e8710a; fill-opacity: 0.12; }
 @media (max-width: 420px) {
   .point-form { grid-template-columns: 1fr; }
 }
