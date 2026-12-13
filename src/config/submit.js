@@ -1,1 +1,1 @@
-export const SUBMIT_EMAIL = 'datasubmission@geoweb.princeton.edu';
+export const SUBMIT_EMAIL = 'floodmarkers@princeton.edu';
